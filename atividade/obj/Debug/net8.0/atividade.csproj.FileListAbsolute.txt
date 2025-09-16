@@ -1,0 +1,14 @@
+C:\_SENAI\atividade\bin\Debug\net8.0\atividade.exe
+C:\_SENAI\atividade\bin\Debug\net8.0\atividade.deps.json
+C:\_SENAI\atividade\bin\Debug\net8.0\atividade.runtimeconfig.json
+C:\_SENAI\atividade\bin\Debug\net8.0\atividade.dll
+C:\_SENAI\atividade\bin\Debug\net8.0\atividade.pdb
+C:\_SENAI\atividade\obj\Debug\net8.0\atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\_SENAI\atividade\obj\Debug\net8.0\atividade.AssemblyInfoInputs.cache
+C:\_SENAI\atividade\obj\Debug\net8.0\atividade.AssemblyInfo.cs
+C:\_SENAI\atividade\obj\Debug\net8.0\atividade.csproj.CoreCompileInputs.cache
+C:\_SENAI\atividade\obj\Debug\net8.0\atividade.dll
+C:\_SENAI\atividade\obj\Debug\net8.0\refint\atividade.dll
+C:\_SENAI\atividade\obj\Debug\net8.0\atividade.pdb
+C:\_SENAI\atividade\obj\Debug\net8.0\atividade.genruntimeconfig.cache
+C:\_SENAI\atividade\obj\Debug\net8.0\ref\atividade.dll
